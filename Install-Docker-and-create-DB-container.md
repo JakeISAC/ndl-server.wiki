@@ -1,0 +1,11 @@
+### Docker
+
+1. [Link to docker website](https://www.docker.com)
+2. Run the following command:
+
+```
+docker run -p 9042:9042 -d --name ndl scylladb/scylla
+```
+
+*This command will first pull and then start a docker container (name does not matter). Takes a few seconds to
+initialize*
