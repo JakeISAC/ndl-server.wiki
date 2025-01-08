@@ -18,7 +18,7 @@ The core features are:
 
 ### Install instructions
 
-1. [Install Docker and start Database](Install-Docker-and-create-DB)
+1. [Install Docker and start Database](Install-Docker-and-create-DB-container)
 2. [Initialize Database](Initialize-Database-(Cassandra-or-ScyllaDB))
 3. [Install Cmake](Install-Cmake)
 4. [Install python packages](Required-packages-(manual-install))
