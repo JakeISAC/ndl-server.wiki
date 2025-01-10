@@ -52,6 +52,7 @@ Add the default user to the database:
 INSERT INTO users.users (username, password) VALUES ('root', '8b4fc67931af9437e645159eb2c106116a656cb629f4f680cd4a5a6603e45d47');
 ```
 Password here is hashed with SHA256.
+
 Password is: `ndl@group3`
 
 ---
